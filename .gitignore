@@ -1,0 +1,9 @@
+@"
+venv/
+__pycache__/
+*.pyc
+.env
+*.joblib
+*.pkl
+.ipynb_checkpoints/
+"@ | Out-File -Encoding utf8 .gitignore
